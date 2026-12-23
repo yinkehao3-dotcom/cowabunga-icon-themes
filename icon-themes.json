@@ -100,5 +100,13 @@
     "preview": "icon-theme-previews/Paper-Cut.png",
     "contact": {},
     "version": "1.0"
+  },
+  {
+    "name": "Ice Relief",
+    "description": "OriginOS-style thick ice-glass slab with a centered fuzzy plush relief icon.",
+    "url": "icon-themes/Ice-Relief.zip",
+    "preview": "icon-theme-previews/Ice-Relief.png",
+    "contact": {},
+    "version": "1.0"
   }
 ]
