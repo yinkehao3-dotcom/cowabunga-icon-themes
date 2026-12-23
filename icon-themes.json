@@ -100,5 +100,13 @@
     "preview": "icon-theme-previews/Paper-Cut.png",
     "contact": {},
     "version": "1.0"
+  },
+  {
+    "name": "Ice Plush",
+    "description": "Thick ice-glass blocks with fuzzy plush icons frozen inside.",
+    "url": "icon-themes/Ice-Plush.zip",
+    "preview": "icon-theme-previews/Ice-Plush.png",
+    "contact": {},
+    "version": "1.0"
   }
 ]
