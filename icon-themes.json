@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Vivacity",
+    "description": "A Vibrant Theme to Light up Your Device!",
+    "url": "icon-themes/Vivacity.zip",
+    "preview": "icon-theme-previews/vivacity-preview.png",
+    "contact": {
+      "Twitter": "@Thenatis1"
+    },
+    "version": "1.3"
+  },
+  {
+    "name": "Lollipop",
+    "description": "",
+    "url": "icon-themes/Lollipop.zip",
+    "preview": "icon-theme-previews/Lollipop.png",
+    "contact": {
+      "Twitter": "@Thenatis1"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Harmony",
+    "description": "",
+    "url": "icon-themes/Harmony.zip",
+    "preview": "icon-theme-previews/Harmony.png",
+    "contact": {
+      "Twitter": "@Thenatis1"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Odysseus",
+    "description": "",
+    "url": "icon-themes/Odysseus.zip",
+    "preview": "icon-theme-previews/Odysseus.png",
+    "contact": {
+      "Twitter": "@daddykool666"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Odysseus Dark",
+    "description": "",
+    "url": "icon-themes/Odysseus-Dark.zip",
+    "preview": "icon-theme-previews/Odysseus-Dark.png",
+    "contact": {
+      "Twitter": "@daddykool666"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Simplest",
+    "description": "",
+    "url": "icon-themes/Simplest.zip",
+    "preview": "icon-theme-previews/Simplest.png",
+    "contact": {
+      "Twitter": "@daddykool666"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Felicity Pro",
+    "description": "",
+    "url": "icon-themes/Felicity-Pro.zip",
+    "preview": "icon-theme-previews/Felicity-Pro.png",
+    "contact": {
+      "Twitter": "@daddykool666"
+    },
+    "version": "1.0"
+  },
+  {
+    "name": "Aurora Glass",
+    "description": "Deep-space glass icons with flowing aurora glow.",
+    "url": "icon-themes/Aurora-Glass.zip",
+    "preview": "icon-theme-previews/Aurora-Glass.png",
+    "contact": {},
+    "version": "1.0"
+  },
+  {
+    "name": "Neon Arcade",
+    "description": "Retro cyberpunk neon-outline icons on pure black.",
+    "url": "icon-themes/Neon-Arcade.zip",
+    "preview": "icon-theme-previews/Neon-Arcade.png",
+    "contact": {},
+    "version": "1.0"
+  },
+  {
+    "name": "Clay Pastel",
+    "description": "Soft 3D clay icons in creamy pastel colors.",
+    "url": "icon-themes/Clay-Pastel.zip",
+    "preview": "icon-theme-previews/Clay-Pastel.png",
+    "contact": {},
+    "version": "1.0"
+  },
+  {
+    "name": "Paper Cut",
+    "description": "Layered paper-cut icons with crisp long shadows.",
+    "url": "icon-themes/Paper-Cut.zip",
+    "preview": "icon-theme-previews/Paper-Cut.png",
+    "contact": {},
+    "version": "1.0"
+  }
+]

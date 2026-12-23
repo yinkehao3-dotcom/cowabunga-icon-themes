@@ -1,0 +1,42 @@
+name: Fetch theme assets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/fetch-themes.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download and copy theme assets
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -o /tmp/pack.zip "https://aka.doubaocdn.com/s/lSMR63AwT5"
+          rm -rf /tmp/pack && mkdir -p /tmp/pack
+          unzip -q /tmp/pack.zip -d /tmp/pack
+          mkdir -p icon-themes icon-theme-previews
+          cp /tmp/pack/icon-themes/*.zip icon-themes/
+          cp /tmp/pack/icon-theme-previews/*.png icon-theme-previews/
+          git clone --depth 1 https://github.com/sourcelocation/Cowabunga-theme-repo.git /tmp/upstream
+          cp /tmp/upstream/icon-themes/*.zip icon-themes/
+          cp /tmp/upstream/icon-theme-previews/*.png icon-theme-previews/
+          cp /tmp/pack/README.md README.md
+          ls -la icon-themes icon-theme-previews
+
+      - name: Commit assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md icon-themes icon-theme-previews
+          git diff --cached --quiet || git commit -m "Add 11 icon themes (7 upstream + 4 original)"
+          git push
