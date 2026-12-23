@@ -1,4 +1,4 @@
-name: Add Ice Relief Theme
+name: Update Ice Relief Theme
 
 on:
   push:
@@ -22,14 +22,14 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p icon-themes icon-theme-previews
-          curl -fsSL --retry 3 -o icon-themes/Ice-Relief.zip "https://aka.doubaocdn.com/s/Vst9Imv7Fm"
-          curl -fsSL --retry 3 -o icon-theme-previews/Ice-Relief.png "https://aka.doubaocdn.com/s/ztJSG8CeTw"
-          ls -la icon-themes/Ice-Relief.zip icon-theme-previews/Ice-Relief.png
+          curl -fsSL --retry 3 -o icon-themes/Ice-Relief.zip "https://aka.doubaocdn.com/s/y32jQ6QvvN"
+          curl -fsSL --retry 3 -o icon-theme-previews/Ice-Relief-Extra.png "https://aka.doubaocdn.com/s/zra7RyyQx7"
+          ls -la icon-themes/Ice-Relief.zip icon-theme-previews/Ice-Relief-Extra.png
 
       - name: Commit Ice Relief assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add icon-themes/Ice-Relief.zip icon-theme-previews/Ice-Relief.png
-          git diff --cached --quiet || git commit -m "Add Ice Relief theme assets (zip + preview)"
+          git add icon-themes/Ice-Relief.zip icon-theme-previews/Ice-Relief-Extra.png
+          git diff --cached --quiet || git commit -m "Ice Relief v1.1: add 20 extra apps (53 icons total)"
           git push

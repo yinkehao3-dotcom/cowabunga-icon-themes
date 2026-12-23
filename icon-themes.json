@@ -103,10 +103,10 @@
   },
   {
     "name": "Ice Relief",
-    "description": "OriginOS-style thick ice-glass slab with a centered fuzzy plush relief icon.",
+    "description": "OriginOS-style thick ice-glass slab with centered fuzzy plush relief icons. 53 icons: 32 base + 20 extra Chinese apps.",
     "url": "icon-themes/Ice-Relief.zip",
     "preview": "icon-theme-previews/Ice-Relief.png",
     "contact": {},
-    "version": "1.0"
+    "version": "1.1"
   }
 ]
