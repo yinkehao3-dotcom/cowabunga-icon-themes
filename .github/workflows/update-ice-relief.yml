@@ -18,18 +18,20 @@ jobs:
         with:
           ref: main
 
-      - name: Download Ice Relief assets
+      - name: Replace repo content with Ice Relief only
         run: |
           set -euo pipefail
+          git rm -rq --ignore-unmatch icon-themes icon-theme-previews
+          git rm -q --ignore-unmatch .github/workflows/fetch-themes.yml .github/workflows/update-aurora.yml
           mkdir -p icon-themes icon-theme-previews
-          curl -fsSL --retry 3 -o icon-themes/Ice-Relief.zip "https://aka.doubaocdn.com/s/eUd02COSFT"
-          curl -fsSL --retry 3 -o icon-theme-previews/Ice-Relief-Extra2.png "https://aka.doubaocdn.com/s/njE7FK9UZw"
-          ls -la icon-themes/Ice-Relief.zip icon-theme-previews/Ice-Relief-Extra2.png
+          curl -fsSL --retry 3 -o icon-themes/Ice-Relief.zip "https://aka.doubaocdn.com/s/YlmIgSl5ZG"
+          curl -fsSL --retry 3 -o icon-theme-previews/Ice-Relief.png "https://aka.doubaocdn.com/s/YOyGou8CDH"
+          ls -la icon-themes icon-theme-previews
 
       - name: Commit Ice Relief assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add icon-themes/Ice-Relief.zip icon-theme-previews/Ice-Relief-Extra2.png
-          git diff --cached --quiet || git commit -m "Ice Relief v1.2: add 17 new apps (70 icons total)"
+          git add icon-themes/Ice-Relief.zip icon-theme-previews/Ice-Relief.png
+          git commit -m "Ice Relief v1.3: replace all themes with 63-icon pack"
           git push
