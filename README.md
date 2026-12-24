@@ -1,6 +1,6 @@
 # Cowabunga 图标主题扩展包（5 套原创主题）
 
-每套主题 32 个图标（Ice Relief 为 53 个），均为 256×256 PNG，文件名 `<bundleid>-large.png`，zip 内为 `<主题名>/` 目录，直接对应 Cowabunga 图标主题格式。
+每套主题 32 个图标（Ice Relief 为 70 个），均为 256×256 PNG，文件名 `<bundleid>-large.png`，zip 内为 `<主题名>/` 目录，直接对应 Cowabunga 图标主题格式。
 
 | 主题 | 风格 | 说明 |
 | --- | --- | --- |
@@ -11,6 +11,8 @@
 | Ice Relief | 冰感毛绒浮雕 | 统一冰玻璃底板 + 严格居中的立体毛绒图标 |
 
 > Ice Relief 已扩展到 **53 个图标**：在原 32 个基础上新增 企业微信、快手、腾讯视频、哔哩哔哩、汽水音乐、DJ多多、闲鱼、领克、九号出行、交管12123、开心消消乐、王者荣耀、豆包、高德地图、百度网盘、QQ邮箱、小米运动（含 Zepp Life）、招商银行、中国工商银行、网商银行。新增预览见 `icon-theme-previews/Ice-Relief-Extra.png`。
+>
+> Ice Relief v1.2 已扩展到 **70 个图标**：新增 平安好车主、海康慧眼、滴滴、台铃智能、王者营地、个人所得税、京东秒送骑士、深圳农商银行、小米耳机、Seetong、UC浏览器、Shadowrocket、中国联通、中国电信、TP-LINK物联、水星WiFi、WxPusher。新增预览见 `icon-theme-previews/Ice-Relief-Extra2.png`。
 
 ## 包含图标（32 个）
 - 苹果自带（20）：电话、信息、Safari、相机、照片、邮件、日历、时钟、天气、备忘录、提醒事项、地图、App Store、设置、音乐、计算器、文件、健康、钱包、家庭
